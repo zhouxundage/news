@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前沿日报 · 2026-11-24</title>
+<style>
+:root{
+  --blue:#1f6feb; --blue2:#e8f1fe;
+  --green:#0f7b52; --green2:#e6f5ef;
+  --orange:#f08c00; --orange2:#fff4e5;
+  --red:#d9363e; --red2:#fdecec;
+  --ink:#1f2937; --mute:#6b7280; --faint:#9ca3af;
+  --line:#e5e7eb; --bg:#f8fafc;
+  --mono:ui-monospace,Consolas,"Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.7 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+header{background:#fff;border-bottom:1px solid var(--line);padding:26px max(20px,4vw) 20px}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{font-size:30px;margin:6px 0 2px;font-weight:700;letter-spacing:-.015em}
+.date{color:var(--mute);font-size:14px}
+.brief{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.brief div{padding:12px 16px;border-radius:10px;font-size:14.5px;line-height:1.65}
+.brief .ai{background:var(--blue2);border-left:4px solid var(--blue);color:#134a9e}
+.brief .med{background:var(--green2);border-left:4px solid var(--green);color:#0b5c3d}
+.brief b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px;opacity:.85}
+.meta-bar{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--faint)}
+main{max-width:1180px;margin:auto;padding:24px 20px 40px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cols>section{min-width:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;
+  margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.sec-head h2{font-size:17px;margin:0;font-weight:700}
+.sec-head span{font-size:12px;color:var(--faint);font-family:var(--mono)}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:10px 0;
+  transition:border-color .15s}
+.item:hover{border-color:#d5dbe4}
+.hd{display:flex;gap:9px;align-items:baseline}
+.idx{font-family:var(--mono);font-size:12px;color:#c7cdd6;font-weight:700;flex:none}
+.title{font-size:15.5px;font-weight:650;line-height:1.45;overflow-wrap:anywhere}
+.title a:hover{color:var(--blue)}
+.src{font-size:11px;padding:1px 7px;border-radius:4px;font-weight:700;letter-spacing:.03em;flex:none}
+.src.STAT{background:var(--orange2);color:#b35c00}
+.src.NEJM{background:var(--blue2);color:#134a9e}
+.src.Lancet{background:var(--red2);color:var(--red)}
+.src.JAMA{background:#f2eefc;color:#6542b8}
+.src.NatMed,.src.NatBiotech{background:var(--green2);color:var(--green)}
+.sum{margin:7px 0 0;font-size:14px;color:#374151;line-height:1.65;overflow-wrap:anywhere}
+.why{margin:8px 0 0;font-size:13.5px;color:#0b5c3d;background:#f6fbf9;
+  border-left:3px solid var(--green);padding:5px 10px;border-radius:0 6px 6px 0}
+.item.ai .why{color:#134a9e;background:#f7faff;border-left-color:var(--blue)}
+.stats{margin-top:8px;font-size:12px;color:var(--faint);font-family:var(--mono);display:flex;gap:12px;flex-wrap:wrap}
+.stats b{color:var(--green);font-weight:700}
+.newtag{color:var(--green);font-weight:700}
+.detail{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);
+  font-size:13.8px;color:#3f4a5a;line-height:1.75}
+.detail.on{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(-3px)}to{opacity:1}}
+.detail a{color:var(--blue);font-size:13px;font-family:var(--mono)}
+.toggle{margin-top:9px;border:0;background:transparent;color:var(--blue);font:inherit;
+  font-size:12.5px;padding:0;cursor:pointer;font-weight:600}
+.toggle:hover{text-decoration:underline}
+footer{max-width:1180px;margin:auto;padding:18px 20px 50px;border-top:1px solid var(--line);
+  color:var(--faint);font-size:12.5px}
+footer .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.hist a{color:var(--blue);font-family:var(--mono);font-size:12px}
+.warnbar{background:var(--red2);border-left:4px solid var(--red);color:#8b1f25;
+  padding:9px 14px;border-radius:8px;font-size:13.5px;margin:12px 0}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.brief{grid-template-columns:1fr}}
+@media(max-width:520px){h1{font-size:22px}.brief div{padding:10px 13px;font-size:13.5px}
+  header{padding:20px 16px 16px}main{padding:18px 14px 30px}footer{padding:16px 14px 40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Daily Briefing · GitHub × 医药</div>
+    <h1>前沿日报</h1>
+    <div class="date">2026-11-24　周二</div>
+    <div class="brief">
+      <div class="ai"><b>AI 风向</b>Agent 技能卷「可验证性」：行为对照与确定性代码图</div>
+      <div class="med"><b>医药风向</b>LGMD 首药获批；NMOSD 安慰剂对照引争议</div>
+    </div>
+    <div class="meta-bar">
+      <span>10 条 · 约 8 分钟读完</span>
+      <span><a href="trend.html" style="color:#1f6feb;font-weight:600">📈 近 30 天趋势 →</a></span>
+      <span>更新于 18:32</span>
+      <span>AI 扫描 182 个项目 · 医药 27 条候选</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  
+  <div class="cols">
+    <section>
+      <div class="sec-head"><h2>⚡ AI 前沿</h2><span>top 5</span></div>
+      
+      <article class="item ai">
+        <div class="hd"><span class="idx">01</span><span class="title"><a href="https://github.com/erkamyaman/rust-anything" target="_blank">erkamyaman/rust-anything</a></span></div>
+        <div class="stats"><span>⭐ 9.0k</span><span><b>+7656</b>/日</span><span>Rust</span><span>8 天</span><span class="newtag">NEW</span></div>
+        <p class="sum">分步把应用改写成 Rust，每步用原版录制的行为做对照</p>
+        <p class="why">▎值得看：把「重构正确性」变成可自动判定的行为等价测试</p>
+        <div class="detail" id="ai-1"><p style="margin:0">关键设计是把 oracle 定为「原版录制下来的行为」，而非人写的期望值——每改一片代码就跑一遍行为回放，通过才算数。这对临床统计编程并不陌生：双重编程也是行为等价检验，只是 oracle 换成第二份独立实现。值得抄的是自动化边界：把「对不对」从评审意见变成可重复执行的断言。搬到 clinstat-lm-eval 上，就是让 CORE 引擎的确定性输出当 oracle，模型输出逐规则对得上。</p><div style="margin-top:8px"><a href="https://github.com/erkamyaman/rust-anything" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-1">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">02</span><span class="title"><a href="https://github.com/sybil-solutions/inference-optimisation-skill" target="_blank">sybil-solutions/inference-optimisation-skill</a></span></div>
+        <div class="stats"><span>⭐ 2.4k</span><span><b>+1449</b>/日</span><span>Python</span><span>8 天</span><span class="newtag">NEW</span></div>
+        <p class="sum">给 agent 的技能：在任意硬件/量化上爬坡优化本地推理速度</p>
+        <p class="why">▎值得看：把 TTFT 与解码吞吐变成可迭代的实验循环，而非调参玄学</p>
+        <div class="detail" id="ai-2"><p style="margin:0">技能自述覆盖六个调优维度：decode、speculative decoding、prefill、KV cache、startup、TTFT。对做评测的人是复现性问题：同一模型在不同量化、不同 batch 下输出会漂，基准不固定就分不清两次评分的差异来自模型还是服务栈。clinstat-lm-eval 若接本地开源模型当 baseline，跑分前先把服务层锁死、把 TTFT 与吞吐记进元数据。</p><div style="margin-top:8px"><a href="https://github.com/sybil-solutions/inference-optimisation-skill" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-2">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">03</span><span class="title"><a href="https://github.com/Graphify-Labs/graphify" target="_blank">Graphify-Labs/graphify</a></span></div>
+        <div class="stats"><span>⭐ 152.7k</span><span><b>+3046</b>/日</span><span>Python</span><span>235 天</span></div>
+        <p class="sum">把代码库连同文档、SQL schema、配置、PDF 建成可查知识图谱</p>
+        <p class="why">▎值得看：确定性 AST 解析、每条边可解释，不依赖向量检索</p>
+        <div class="detail" id="ai-3"><p style="margin:0">它把「no vector store」当卖点：本地确定性 AST 解析，边有解释，同一输入永远得到同一张图。对受监管交付是决定性的——向量检索的召回不可复现，审计时说不清为什么这条规则被召回、那条没有。而 SAS/R 程序、define.xml、SAP、注释 CRF 之间的关系本来就是图结构，不是文档堆。用它把程序与规则映射成图，能直接回答某个衍生变量由哪段逻辑产生、影响哪些输出。</p><div style="margin-top:8px"><a href="https://github.com/Graphify-Labs/graphify" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-3">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">04</span><span class="title"><a href="https://github.com/thedotmack/claude-mem" target="_blank">thedotmack/claude-mem</a></span></div>
+        <div class="stats"><span>⭐ 119.4k</span><span><b>+1420</b>/日</span><span>TypeScript</span><span>450 天</span></div>
+        <p class="sum">跨会话持久记忆：记录动作、压缩、再把相关上下文注回下轮</p>
+        <p class="why">▎值得看：支持列表里已有 Hermes，可直接给现有装置补记忆层</p>
+        <div class="detail" id="ai-4"><p style="margin:0">机制是捕获 agent 在会话里做过的每件事，压缩后按相关性注入未来会话，兼容 Claude Code、Codex、Gemini、Hermes、Copilot 等宿主。价值明确：长周期项目里反复重讲背景是纯损耗。但对他有个陷阱——自动注入的记忆若不在版本控制里，同一份 prompt 两次跑出不同结果就无从排查。要用就得把注入内容落盘成可 diff 的文本，记忆层当配置管，别当黑盒缓存。</p><div style="margin-top:8px"><a href="https://github.com/thedotmack/claude-mem" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-4">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">05</span><span class="title"><a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank">deepseek-ai/deepseek-harness</a></span></div>
+        <div class="stats"><span>⭐ 286.4k</span><span><b>+3354</b>/日</span><span>TypeScript</span><span>103 天</span></div>
+        <p class="sum">DeepSeek 的 agent harness，主张一切皆插件</p>
+        <p class="why">▎值得看：插件边界怎么切，是自建装置时最该抄的架构决策</p>
+        <div class="detail" id="ai-5"><p style="margin:0">主张 Everything is a Plugin，把 skill、tool、记忆、安全各层的替换成本压到最低，与 Hermes 的 skill+plugin 路线同族。他的选择点不在模型而在抽象层次：clinstat-lm-eval 若要跑多裁判、多模型编排，harness 的接口设计决定了以后加一个裁判是改十行还是重写。看插件注册与生命周期约定，比看任何单个插件都值。</p><div style="margin-top:8px"><a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-5">展开解读 ▾</button>
+      </article>
+    </section>
+    <section>
+      <div class="sec-head"><h2>💊 医药动态</h2><span>top 5</span></div>
+      
+      <article class="item med">
+        <div class="hd"><span class="idx">01</span><span class="src STAT">STAT</span><span class="title"><a href="https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss" target="_blank">FDA 批准 BridgeBio 的 Welgemda：肢带型肌营养不良首个药物</a></span></div>
+        <div class="stats"><span>2026-11-23</span></div>
+        <p class="sum">长期被忽视的 LGMD 拿到首个 FDA 批准药物，被看好有十亿美元级年销售潜力</p>
+        <p class="why">▎对你：罕见病「首药」：小样本 + 替代终点的审批范式样本</p>
+        <div class="detail" id="med-1"><p style="margin:0">罕见病首药的意义不只是多一个药。患者池小，随机对照撑不起硬终点（走到轮椅、呼吸衰竭要随访很多年），所以这类审批长期靠小样本、单臂加自然史对照，终点落在功能量表这类替代指标上。它一旦批下来就成为同赛道后续试验的锚：监管接受过什么样的对照、终点与随访长度，后来者照着写能省沟通与样本量。反过来，首药定下的终点若偏软，整个赛道的证据强度会被拉低。</p><div style="margin-top:8px"><a href="https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-1">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">02</span><span class="src NatMed">NatMed</span><span class="title"><a href="https://www.nature.com/articles/s41591-026-04781-0" target="_blank">Nat Med：AQP4 抗体阳性 NMOSD 试验的安慰剂对照引发质疑</a></span></div>
+        <div class="stats"><span>2026-11-20</span></div>
+        <p class="sum">读者来信质疑 Obinutuzumab β 在 NMOSD 试验中设安慰剂对照，作者书面回复</p>
+        <p class="why">▎对你：已有有效疗法时还能不能设安慰剂？直接改方案设计</p>
+        <div class="detail" id="med-2"><p style="margin:0">伦理与设计交界处的经典张力。AQP4 抗体阳性 NMOSD 已不是无药可用，此时设安慰剂对照能把效应量估得最干净，代价是让受试者在有药可用前提下延迟治疗，伦理审查越来越难过。统计上要回答替代方案够不够：加载设计会稀释效应、抬高样本量；非劣效设计需事先约定界值并承担「证明不更差」的说服成本。争论的价值是把界值、对照、样本量这些平时埋在方案里的假设摊到台面上。</p><div style="margin-top:8px"><a href="https://www.nature.com/articles/s41591-026-04781-0" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-2">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">03</span><span class="src NatMed">NatMed</span><span class="title"><a href="https://www.nature.com/articles/d41591-026-00058-8" target="_blank">智能手表 + AI 筛查未诊断高血压，表现接近诊室测量</a></span></div>
+        <div class="stats"><span>2026-11-19</span></div>
+        <p class="sum">前瞻性临床研究中 AI 加持的消费级手表测压与诊室测量表现相当，指向机会性筛查</p>
+        <p class="why">▎对你：AI 筛查研究的骨架是诊断准确性，不是优效检验</p>
+        <div class="detail" id="med-3"><p style="margin:0">这类研究常被误读成器械对器械的比较，实际是诊断准确性：以诊室血压为参考标准，看偏倚、一致性与阈值取舍。「表现相当」背后通常是一致性分析或非劣判断，主要终点定义、参考标准的测量次数、人群里已诊断者占比都会显著改变结论。筛查场景尤其要紧的是阳性预测值随患病率变化——人群构成一变，同一阈值给出的 PPV 就掉下来。读原文先找主要终点与入排。</p><div style="margin-top:8px"><a href="https://www.nature.com/articles/d41591-026-00058-8" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-3">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">04</span><span class="src STAT">STAT</span><span class="title"><a href="https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss" target="_blank">口服药 II 期结果积极：湿疹领域出现 Dupixent 口服挑战者</a></span></div>
+        <div class="stats"><span>2026-11-23</span></div>
+        <p class="sum">Kymera 候选药在 244 例患者 II 期试验中给出类 Dupixent 的缓解，且为口服剂型</p>
+        <p class="why">▎对你：后来者的 II 期怎么定终点，决定 III 期能不能成</p>
+        <div class="detail" id="med-4"><p style="margin:0">口服对生物制剂的叙事是「剂型优势 + 疗效不劣」，听着顺，落地全在终点上。II 期通常报连续型的严重度改善幅度，对样本量友好、曲线好看；III 期监管要的是二分类应答率（达到某档改善的患者比例），两者不是线性换算——均值改善漂亮但分布右偏时，应答率可能不及格。再要对比已上市生物制剂，头对头成本高，间接比较又得处理跨试验人群差异。 真正看点不是 244 例，而是 III 期会不会换主要终点。</p><div style="margin-top:8px"><a href="https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-4">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">05</span><span class="src NatBiotech">NatBiotech</span><span class="title"><a href="https://www.nature.com/articles/s41587-026-03284-0" target="_blank">Nat Biotech：空间组学的可扩展差异检验统一框架</a></span></div>
+        <div class="stats"><span>2026-11-23</span></div>
+        <p class="sum">新框架实现细胞类型分辨率的空间组学差异分析，并声称可扩展到大规模数据</p>
+        <p class="why">▎对你：差异检验的零假设怎么定，直接决定假阳性率</p>
+        <div class="detail" id="med-5"><p style="margin:0">空间组学的统计难点是空间自相关：相邻位置表达高度相关，独立性假设一破，常规 t 检验或秩和检验会系统性高估显著性，做几千个基因就是成片假阳性。「统一框架 + 可扩展」通常意味着在零模型上做文章——置换检验，或用混合模型/图结构近似吸收空间相关，再加速到全基因组规模。这类文章真正贡献不在结论，而在怎么定义零假设。跟他做评测裁判是同一个问题：打分器的校准误差比分数更值得盯。</p><div style="margin-top:8px"><a href="https://www.nature.com/articles/s41587-026-03284-0" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-5">展开解读 ▾</button>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>数据源</b>　GitHub Search API（star 日增快照差分）· STAT · NEJM · The Lancet · JAMA · Nature Medicine · Nature Biotechnology</div>
+    <div class="row">
+      <span>每日 20:35 自动更新</span>
+      <span>监管动态由 STAT 报道覆盖（FDA/EMA 官网 RSS 在本机不可达）</span>
+    </div>
+    <div class="row hist"><span>近期归档</span><a href="archive/2026-11-18.html">11-18</a> · <a href="archive/2026-11-17.html">11-17</a></div>
+    <div class="row"><span>摘要与点评为编辑整理，点标题看原文；数字以原文为准。</span></div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var d=document.getElementById(b.dataset.t);
+    var on=d.classList.toggle('on');
+    b.textContent = on ? '收起 ▴' : '展开解读 ▾';
+  });
+});
+</script>
+</body>
+</html>
