@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前沿日报 · 2026-11-25</title>
+<style>
+:root{
+  --blue:#1f6feb; --blue2:#e8f1fe;
+  --green:#0f7b52; --green2:#e6f5ef;
+  --orange:#f08c00; --orange2:#fff4e5;
+  --red:#d9363e; --red2:#fdecec;
+  --ink:#1f2937; --mute:#6b7280; --faint:#9ca3af;
+  --line:#e5e7eb; --bg:#f8fafc;
+  --mono:ui-monospace,Consolas,"Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.7 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+header{background:#fff;border-bottom:1px solid var(--line);padding:26px max(20px,4vw) 20px}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{font-size:30px;margin:6px 0 2px;font-weight:700;letter-spacing:-.015em}
+.date{color:var(--mute);font-size:14px}
+.brief{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.brief div{padding:12px 16px;border-radius:10px;font-size:14.5px;line-height:1.65}
+.brief .ai{background:var(--blue2);border-left:4px solid var(--blue);color:#134a9e}
+.brief .med{background:var(--green2);border-left:4px solid var(--green);color:#0b5c3d}
+.brief b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px;opacity:.85}
+.meta-bar{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--faint)}
+main{max-width:1180px;margin:auto;padding:24px 20px 40px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cols>section{min-width:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;
+  margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.sec-head h2{font-size:17px;margin:0;font-weight:700}
+.sec-head span{font-size:12px;color:var(--faint);font-family:var(--mono)}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:10px 0;
+  transition:border-color .15s}
+.item:hover{border-color:#d5dbe4}
+.hd{display:flex;gap:9px;align-items:baseline}
+.idx{font-family:var(--mono);font-size:12px;color:#c7cdd6;font-weight:700;flex:none}
+.title{font-size:15.5px;font-weight:650;line-height:1.45;overflow-wrap:anywhere}
+.title a:hover{color:var(--blue)}
+.src{font-size:11px;padding:1px 7px;border-radius:4px;font-weight:700;letter-spacing:.03em;flex:none}
+.src.STAT{background:var(--orange2);color:#b35c00}
+.src.NEJM{background:var(--blue2);color:#134a9e}
+.src.Lancet{background:var(--red2);color:var(--red)}
+.src.JAMA{background:#f2eefc;color:#6542b8}
+.src.NatMed,.src.NatBiotech{background:var(--green2);color:var(--green)}
+.sum{margin:7px 0 0;font-size:14px;color:#374151;line-height:1.65;overflow-wrap:anywhere}
+.why{margin:8px 0 0;font-size:13.5px;color:#0b5c3d;background:#f6fbf9;
+  border-left:3px solid var(--green);padding:5px 10px;border-radius:0 6px 6px 0}
+.item.ai .why{color:#134a9e;background:#f7faff;border-left-color:var(--blue)}
+.stats{margin-top:8px;font-size:12px;color:var(--faint);font-family:var(--mono);display:flex;gap:12px;flex-wrap:wrap}
+.stats b{color:var(--green);font-weight:700}
+.newtag{color:var(--green);font-weight:700}
+.detail{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);
+  font-size:13.8px;color:#3f4a5a;line-height:1.75}
+.detail.on{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(-3px)}to{opacity:1}}
+.detail a{color:var(--blue);font-size:13px;font-family:var(--mono)}
+.toggle{margin-top:9px;border:0;background:transparent;color:var(--blue);font:inherit;
+  font-size:12.5px;padding:0;cursor:pointer;font-weight:600}
+.toggle:hover{text-decoration:underline}
+footer{max-width:1180px;margin:auto;padding:18px 20px 50px;border-top:1px solid var(--line);
+  color:var(--faint);font-size:12.5px}
+footer .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.hist a{color:var(--blue);font-family:var(--mono);font-size:12px}
+.warnbar{background:var(--red2);border-left:4px solid var(--red);color:#8b1f25;
+  padding:9px 14px;border-radius:8px;font-size:13.5px;margin:12px 0}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.brief{grid-template-columns:1fr}}
+@media(max-width:520px){h1{font-size:22px}.brief div{padding:10px 13px;font-size:13.5px}
+  header{padding:20px 16px 16px}main{padding:18px 14px 30px}footer{padding:16px 14px 40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Daily Briefing · GitHub × 医药</div>
+    <h1>前沿日报</h1>
+    <div class="date">2026-11-25　周三</div>
+    <div class="brief">
+      <div class="ai"><b>AI 风向</b>Agent 转向自证：并行验收、审美自检、协议层省钱</div>
+      <div class="med"><b>医药风向</b>罗氏乳腺癌药一周两批；空间组学差异检验有了统一框架</div>
+    </div>
+    <div class="meta-bar">
+      <span>10 条 · 约 8 分钟读完</span>
+      <span><a href="trend.html" style="color:#1f6feb;font-weight:600">📈 近 30 天趋势 →</a></span>
+      <span>更新于 19:23</span>
+      <span>AI 扫描 183 个项目 · 医药 27 条候选</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  
+  <div class="cols">
+    <section>
+      <div class="sec-head"><h2>⚡ AI 前沿</h2><span>top 5</span></div>
+      
+      <article class="item ai">
+        <div class="hd"><span class="idx">01</span><span class="title"><a href="https://github.com/pierridotite/mobile-agent-testers" target="_blank">pierridotite/mobile-agent-testers</a></span></div>
+        <div class="stats"><span>⭐ 2.1k</span><span><b>+431</b>/日</span><span>Python</span><span>9 天</span><span class="newtag">NEW</span></div>
+        <p class="sum">20 台设备并行跑 AI 测试员，专抓断流、翻译、布局与无障碍 bug</p>
+        <p class="why">▎值得看：把「用户能不能走完」变成流水线里可复现的断言</p>
+        <div class="detail" id="ai-1"><p style="margin:0">关键不在于 AI 会点屏幕，而在于把每台真机当独立环境并行、失败以截图与步骤回放呈现，任何一条 flaky 都能定位到具体页面。这正是你要的验收口径：业务用户视角点击驱动、产物真的新增，而不是后台先跑通再往前端贴结果。可迁移的点是把验收写进流水线而非写进 checklist——clinstat-lm-eval 同理，每个用例要固定输入、确定性裁判、留失败现场，否则「过了」只是一句话。</p><div style="margin-top:8px"><a href="https://github.com/pierridotite/mobile-agent-testers" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-1">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">02</span><span class="title"><a href="https://github.com/paperclipai/paperclip" target="_blank">paperclipai/paperclip</a></span></div>
+        <div class="stats"><span>⭐ 116.9k</span><span><b>+363</b>/日</span><span>TypeScript</span><span>268 天</span></div>
+        <p class="sum">开源的 agent 工作台：给多个 agent 派活、看状态、归档产出</p>
+        <p class="why">▎值得看：多 agent 协作从脚本编排升级成有台账的组织</p>
+        <div class="detail" id="ai-2"><p style="margin:0">它把 agent 当员工管：任务分派、状态流转、产出归档集中在一个界面，等于给 agent 团队配了工单系统与人事系统。对你意味着两件事——同时跑日报、评测、数据核查几条流水线时，谁在跑、跑到哪、昨天那版产出存在哪，可查而不靠记忆；二是审计视角，每次变更都有归属与顺序。这跟临床试验里 traceability 的思路同源：不是记得做过，而是能指出来谁在什么时间改了什么。</p><div style="margin-top:8px"><a href="https://github.com/paperclipai/paperclip" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-2">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">03</span><span class="title"><a href="https://github.com/Leonxlnx/taste-skill" target="_blank">Leonxlnx/taste-skill</a></span></div>
+        <div class="stats"><span>⭐ 121.3k</span><span><b>+473</b>/日</span><span>JavaScript</span><span>279 天</span></div>
+        <p class="sum">给 coding agent 上审美的技能：先定美术方向，再用浏览器渲染自检</p>
+        <p class="why">▎值得看：把「好看」变成可用截图比对的验收项</p>
+        <div class="detail" id="ai-3"><p style="margin:0">它强制两步：动手前先定参考图与美术方向，写完后用真实浏览器渲染再对照检查，而不是让模型凭语感生成通用 AI 页面。这补的正是你反复踩的坑——token 级改动不算设计改进，两张截图看不出差别就是没改。做法可直接抄到 clinstat-lm-eval 的任何展示页：先锁参考图，再锁可量化的 diff 阈值，人只复核差异区域，而不是从零评判整体观感。</p><div style="margin-top:8px"><a href="https://github.com/Leonxlnx/taste-skill" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-3">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">04</span><span class="title"><a href="https://github.com/XinaTian/MROffice" target="_blank">XinaTian/MROffice</a></span></div>
+        <div class="stats"><span>⭐ 4.5k</span><span><b>+1047</b>/日</span><span>TypeScript</span><span>15 天</span><span class="newtag">NEW</span></div>
+        <p class="sum">浏览器 Office 套件，Copilot 直改真 docx/xlsx</p>
+        <p class="why">▎值得看：让模型操作真实交付文件，而不是生成文本再人工搬</p>
+        <div class="detail" id="ai-4"><p style="margin:0">它不走导出再转换的路子，而是在真实 OOXML 文件上就地编辑，并对外暴露 MCP，让 Claude、Codex 这类客户端直接读写文档。对统计编程的启发在交付层：TFL 壳、SAP 附录、核查清单大多是 Word 与 Excel，若 agent 能保留格式地改原文件，人工只剩核对。但风险同样在就地改——必须配版本比对，否则格式变动与内容变动混在一份 diff 里，谁也说不清改了什么。</p><div style="margin-top:8px"><a href="https://github.com/XinaTian/MROffice" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-4">展开解读 ▾</button>
+      </article>
+      <article class="item ai">
+        <div class="hd"><span class="idx">05</span><span class="title"><a href="https://github.com/INK-Q/agy-fast" target="_blank">INK-Q/agy-fast</a></span></div>
+        <div class="stats"><span>⭐ 1.4k</span><span><b>+559</b>/日</span><span>TypeScript</span><span>6 天</span><span class="newtag">NEW</span></div>
+        <p class="sum">给 Antigravity 套一层 MCP 中间件，压缩轮次、配额与上传流量</p>
+        <p class="why">▎值得看：成本优化发生在协议层，既不动 UI 也不换模型</p>
+        <div class="detail" id="ai-5"><p style="margin:0">思路是在 MCP 层压缩与缓存每轮都要重发的工具描述和上下文，从而减少真实传输的 token；作者自报轮次 -34%、配额 -31%、上传 -40%，未经独立验证。值得记的是位置：省钱的杠杆常常不在换更小的模型，而在砍掉固定开销。自建 agent 流水线照此自查——system prompt 与工具 schema 若有几万 token 且每轮重发，先治这个，再谈模型选型。</p><div style="margin-top:8px"><a href="https://github.com/INK-Q/agy-fast" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="ai-5">展开解读 ▾</button>
+      </article>
+    </section>
+    <section>
+      <div class="sec-head"><h2>💊 医药动态</h2><span>top 5</span></div>
+      
+      <article class="item med">
+        <div class="hd"><span class="idx">01</span><span class="src STAT">STAT</span><span class="title"><a href="https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss" target="_blank">罗氏乳腺癌口服药一周内拿下第二个 FDA 批准</a></span></div>
+        <div class="stats"><span>2026-11-24</span></div>
+        <p class="sum">新增术后早期乳腺癌适应症，是一周内的第二项 FDA 批准</p>
+        <p class="why">▎对你：同一分子连拿两个批件，看的是同一批数据怎么切</p>
+        <div class="detail" id="med-1"><p style="margin:0">一周两批说明监管路径上把不同人群、不同治疗线拆成独立申请分批递交，而不是攒成一个大包裹。对统计师的可读之处在证据结构：早期术后辅助与晚期解救的对照设置、随访长度与疗效评估口径都不同，同一分子的获益幅度不能跨线外推。做管线或竞品梳理时，看到「第二个适应症」应先问三句：哪一线、对照是什么、主要分析人群是 ITT 还是全切除人群。</p><div style="margin-top:8px"><a href="https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-1">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">02</span><span class="src JAMA">JAMA</span><span class="title"><a href="https://jamanetwork.com/journals/jama/fullarticle/2856280" target="_blank">FDA 批准疱疹病毒皮损新疗法，限定免疫功能低下成人</a></span></div>
+        <div class="stats"><span>2026-11-24</span></div>
+        <p class="sum">面向免疫受损成人黏膜皮肤 HSV 病变的新治疗获批</p>
+        <p class="why">▎对你：窄人群加高未满足需求，是典型的小样本审批场景</p>
+        <div class="detail" id="med-2"><p style="margin:0">适应人群写得很窄——免疫功能低下且出现黏膜皮肤病变的成人。这类人群做大型随机对照既不现实也不合伦理，监管上往往以更小的证据包换取可及性，代价是上市后证据与说明书限制更重。读这类批件要盯三件事：主要终点是愈合时间还是完全愈合率、对照是安慰剂还是现有标准治疗、以及「限于该人群」这句如何切断外推。三点任何一点变了，结论就不能照搬到普通人群。</p><div style="margin-top:8px"><a href="https://jamanetwork.com/journals/jama/fullarticle/2856280" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-2">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">03</span><span class="src JAMA">JAMA</span><span class="title"><a href="https://jamanetwork.com/journals/jama/fullarticle/2856275" target="_blank">强化降压在合并与不合并 CKD 人群中均降低心血管风险</a></span></div>
+        <div class="stats"><span>2026-11-24</span></div>
+        <p class="sum">系统评价与 meta 分析：强化降压对主要心血管事件获益一致</p>
+        <p class="why">▎对你：「有无 CKD」当亚组还是当效应修饰，决定指南怎么写</p>
+        <div class="detail" id="med-3"><p style="margin:0">这类 meta 分析的技术核心不是合并效应量，而是把「有无 CKD」当亚组还是当效应修饰因子：前者只报分层结果，后者要检验交互项并给出区间，两者对指南措辞的分量完全不同。CKD 患者长期被大型降压试验排除，靠 meta 分析补证据时，基线肾功能定义不统一、eGFR 分层切点不一致是最常见的异质性来源。看结论前先翻 heterogeneity 与交互检验，再决定要不要信这个「一致」。</p><div style="margin-top:8px"><a href="https://jamanetwork.com/journals/jama/fullarticle/2856275" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-3">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">04</span><span class="src NatBiotech">NatBiotech</span><span class="title"><a href="https://www.nature.com/articles/s41587-026-03284-0" target="_blank">空间组学的可扩展差异检验统一框架</a></span></div>
+        <div class="stats"><span>2026-11-23</span></div>
+        <p class="sum">面向细胞类型分辨率的空间组学差异分析框架，强调可扩展</p>
+        <p class="why">▎对你：检验单位是 spot、细胞还是区域，直接决定 FDR 怎么控</p>
+        <div class="detail" id="med-4"><p style="margin:0">空间组学的统计难点有三层：观测单位是 spot 还是分割出的细胞、同一张切片内的空间自相关让独立性假设失效、以及数万基因乘数十细胞类型的多重检验如何控 FDR。号称统一的框架通常是给出可组合的模型接口，把归一化、细胞类型反卷积与差异检验串起来，并让计算量随细胞数而非切片数增长。评估这类方法别只看它能跑多大，要看零假设下的校准与假阳性率有没有报。</p><div style="margin-top:8px"><a href="https://www.nature.com/articles/s41587-026-03284-0" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-4">展开解读 ▾</button>
+      </article>
+      <article class="item med">
+        <div class="hd"><span class="idx">05</span><span class="src NatMed">NatMed</span><span class="title"><a href="https://www.nature.com/articles/s41591-026-04758-z" target="_blank">晚出生世代记忆更好，衰退也更慢</a></span></div>
+        <div class="stats"><span>2026-11-25</span></div>
+        <p class="sum">约 21.9 万人、随访最长 30 年：新一代认知起点更高、下降更缓</p>
+        <p class="why">▎对你：年龄、时期、队列三者纠缠，是这类结论的全部难点</p>
+        <div class="detail" id="med-5"><p style="margin:0">这是标准的年龄-时期-队列问题：得分随年龄下降是年龄效应，测量年份对应的诊疗与教育水平变化是时期效应，出生世代的教育与健康暴露差异是队列效应，三者在同一模型里线性不可同时识别。能得出「世代更替解释痴呆发病率下降」，靠的是同一批人反复测量的纵向设计，把组内下降与组间起点拆开。读任何「活得久所以病人更多」的推算，先扣掉发病率的世代下降再谈负担。</p><div style="margin-top:8px"><a href="https://www.nature.com/articles/s41591-026-04758-z" target="_blank">读原文 ↗</a></div></div>
+        <button class="toggle" data-t="med-5">展开解读 ▾</button>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>数据源</b>　GitHub Search API（star 日增快照差分）· STAT · NEJM · The Lancet · JAMA · Nature Medicine · Nature Biotechnology</div>
+    <div class="row">
+      <span>每日 20:35 自动更新</span>
+      <span>监管动态由 STAT 报道覆盖（FDA/EMA 官网 RSS 在本机不可达）</span>
+    </div>
+    <div class="row hist"><span>近期归档</span><a href="archive/2026-11-24.html">11-24</a> · <a href="archive/2026-11-18.html">11-18</a> · <a href="archive/2026-11-17.html">11-17</a></div>
+    <div class="row"><span>摘要与点评为编辑整理，点标题看原文；数字以原文为准。</span></div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var d=document.getElementById(b.dataset.t);
+    var on=d.classList.toggle('on');
+    b.textContent = on ? '收起 ▴' : '展开解读 ▾';
+  });
+});
+</script>
+</body>
+</html>
