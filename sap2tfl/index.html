@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAP2TFL 运行产物 · RUN_DEMO_001</title>
+<style>
+:root{--blue:#1f6feb;--blue2:#e8f1fe;--green:#0f7b52;--green2:#e6f5ef;
+--red:#d9363e;--red2:#fdecec;--ink:#1f2937;--mute:#6b7280;--faint:#9ca3af;
+--line:#e5e7eb;--bg:#f8fafc;--mono:ui-monospace,Consolas,"Microsoft YaHei",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:28px max(20px,5vw) 22px}
+.wrap{max-width:820px;margin:auto}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{font-size:27px;margin:6px 0 4px;font-weight:700;letter-spacing:-.015em}
+.sub{color:var(--mute);font-size:14px}
+.warn{margin-top:14px;background:var(--red2);border-left:4px solid var(--red);border-radius:8px;
+padding:10px 14px;font-size:13.5px;color:#8b1f25}
+main{max-width:820px;margin:auto;padding:24px 20px 50px}
+.item{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);
+border-radius:12px;padding:14px 18px;margin:10px 0;text-decoration:none;color:inherit;transition:border-color .15s}
+.item:hover{border-color:#c9d4e3}
+.item .n{font:700 12px var(--mono);color:#c7cdd6;flex:none}
+.item .t{font-weight:650;font-size:15.5px}
+.item .m{font:12px var(--mono);color:var(--faint);margin-left:auto;flex:none}
+.ok{color:var(--green);font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:18px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:#f3f6fa}
+footer{max-width:820px;margin:auto;padding:16px 20px 50px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{font-family:var(--mono);font-size:13px;background:#eef2f7;padding:1px 5px;border-radius:4px}
+</style></head><body>
+<header><div class="wrap">
+<div class="eyebrow">SAP2TFL · Runtime Demo</div>
+<h1>运行产物 · RUN_DEMO_001</h1>
+<div class="sub">Freeze FRZ_DEMO_001 · 合成数据 · 全引擎 smoke test</div>
+<div class="warn">⚠️ NOT GxP VALIDATED — NOT FOR SUBMISSION。这是 runtime 生成的合成数据，仅用于验证流水线可运行。</div>
+</div></header>
+<main>
+<a class="item" href="t_14_1_demographics.html"><span class="n">01</span><span class="t">Table 14.1 Demographics</span><span class="m">AWARD_SUMMARY · <span class="ok">QC ✓</span></span></a>
+<a class="item" href="t_14_2_survival.html"><span class="n">02</span><span class="t">Table 14.2 Time-to-event</span><span class="m">LOCAL_SURVIVAL · <span class="ok">QC ✓</span></span></a>
+<a class="item" href="t_14_3_shift.html"><span class="n">03</span><span class="t">Table 14.3 Laboratory shift</span><span class="m">LOCAL_SHIFT · <span class="ok">QC ✓</span></span></a>
+<a class="item" href="l_16_1_ae.html"><span class="n">04</span><span class="t">Listing 16.1 Adverse events</span><span class="m">LOCAL_LISTING · <span class="ok">QC ✓</span></span></a>
+<a class="item" href="f_14_2_km.html"><span class="n">05</span><span class="t">Figure F14.2 Kaplan-Meier</span><span class="m">LOCAL_FIGURE · <span class="ok">QC ✓</span></span></a>
+
+<table>
+<tr><th>项</th><th>值</th></tr>
+<tr><td>run 状态</td><td><span class="ok">QC_PASSED</span>（5/5 outputs，0 issues）</td></tr>
+<tr><td>freeze id</td><td><code>FRZ_DEMO_001</code></td></tr>
+<tr><td>review 记录</td><td>17 个 artifact 全部 APPROVED（绑定 canonical SHA-256）</td></tr>
+<tr><td>数据来源</td><td><code>generate_runtime_study.py</code> 生成的合成 ADaM（4 个 XPT）</td></tr>
+<tr><td>执行环境</td><td>Python 3.14.8 · R 4.6.1 · Kiteweave / AwARD 本地源码</td></tr>
+</table>
+</main>
+<footer><div class="wrap">
+每张表页脚都带 <code>display_structure_sha256</code> 与 <code>instance_sha256</code>，可用于复现性比对。<br>
+<a href="https://zhouxundage.github.io/news/">← 回到前沿日报</a>
+</div></footer>
+</body></html>
